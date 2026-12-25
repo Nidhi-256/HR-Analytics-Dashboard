@@ -102,19 +102,19 @@ Key Observations:
 
 Overall HR Attrition Dashboard
 
-"Overall HR Dashboard" (./Screenshots/Overall-Dashboard.png)
+![Overall HR Dashboard] (./Screenshots/Overall-Dashboard.png)
 
 Human Resources Department
 
-"Human Resources Dashboard" (./Screenshots/Human-Resources.png)
+![Human Resources Dashboard] (./Screenshots/Human-Resources.png)
 
 Research & Development Department
 
-"Research and Development Dashboard" (./Screenshots/Research-Development.png)
+![Research and Development Dashboard] (./Screenshots/Research-Development.png)
 
 Sales Department
 
-"Sales Dashboard" (./Screenshots/Sales.png)
+![Sales Dashboard] (./Screenshots/Sales.png)
 
 🛠️ Tools & Technologies
 
